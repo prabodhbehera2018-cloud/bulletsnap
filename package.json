@@ -1,0 +1,23 @@
+{
+  "name": "bullet-snap",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Bullet Snap cinematic video editing portfolio and client booking studio",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "node server/index.mjs",
+    "start": "node server/index.mjs",
+    "test": "node --test scripts/bullet-snap.test.mjs",
+    "projects": "node scripts/projects.mjs"
+  },
+  "dependencies": {
+    "three": "^0.187.0"
+  },
+  "devDependencies": {
+    "linkedom": "^0.18.15",
+    "puppeteer-core": "^25.16.0",
+    "vite": "^8.3.6"
+  }
+}

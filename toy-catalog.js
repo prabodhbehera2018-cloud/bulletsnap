@@ -1,0 +1,66 @@
+// Retailer descriptions are not independent tests. Confirm the exact variant
+// and available stock before accepting an order. No invented prices or rankings.
+export const toyProducts = [
+  {
+    id: 'e88-pro', name: 'E88 Pro', kind: 'toy', label: 'A little curiosity. A first flight.',
+    image: '/assets/e88-pro.png', color: 'Black', style: 'First flights',
+    description: 'A compact folding quadcopter for exploring the basics. Ask us about the exact camera version, included batteries, and current availability before ordering.',
+    tags: ['Foldable design', 'Recreational flying', 'Variant check'],
+    source: 'https://zonealpha.in/products/e88-pro-drone-with-4k-camera-wifi-fpv-1080p-hd-dual-foldable-rc-drone-altitude-hold-headless-mode-visual-positioning-auto-return-app-control-multicolor',
+    note: 'E88 Pro is sold in different configurations. Retailer camera-resolution labels are unverified marketing claims. The reference listing was marked sold out when checked; our stock is confirmed individually.',
+  },
+  {
+    id: 'djw-p6-max', name: 'DJW P6 Max', kind: 'toy', label: 'Small drone. Playful possibilities.',
+    image: '/assets/djw-p6-max.png', color: 'Light grey', style: 'Everyday play',
+    description: 'A recreational quadcopter with a compact, guarded design. The retailer lists a camera, LED lights, and optical-flow positioning; ask us to confirm the supplied version.',
+    tags: ['Compact format', 'Guarded design', 'Camera model'],
+    source: 'https://zonealpha.in/products/djw-p6-max-drone-smart-rc-quadcopter-with-1080p-camera-led-lights-optical-flow',
+    note: 'Retailer-described features are not independently tested. Confirm camera output, sensing limitations, batteries, and included accessories with us.',
+  },
+  {
+    id: 'djw-m5-ultra', name: 'DJW M5 Ultra', kind: 'toy', label: 'Take your next step.',
+    image: '/assets/djw-m5-ultra.png', color: 'Grey', style: 'Display remote',
+    description: 'A folding recreational drone listed with a display remote and a dual-battery bundle. Explore the reference listing, then ask us about the configuration we can supply.',
+    tags: ['Folding arms', 'Display remote listing', 'Bundle check'],
+    source: 'https://zonealpha.in/products/djw-m5-ultra',
+    note: 'The retailer lists GPS and 4K camera claims; neither has been independently validated here. Exact capabilities and supplied accessories need confirmation.',
+  },
+  {
+    id: 'k19-max', name: 'K19 Max', kind: 'toy', label: 'A new direction to explore.',
+    image: '/assets/k19-max.png', color: 'Light grey', style: 'Recreational camera',
+    description: 'A folding camera-drone listing in our recreational selection. Ask for the exact model, weight, camera sample, and included equipment before deciding.',
+    tags: ['Folding design', 'Camera model', 'Configuration check'],
+    source: 'https://zonealpha.in/products/k19-max-4k-drone-gps-360-obstacle-avoidance',
+    note: 'This is the retailer-listed K19 Max. It has not been verified as a Dynalog-branded K19. GPS, camera, and obstacle-sensing claims require confirmation.',
+  },
+  {
+    id: 'j6-pro', name: 'J6 Pro', kind: 'toy', label: 'Make room for more play.',
+    image: '/assets/j6-pro.png', color: 'Black', style: 'Recreational camera',
+    description: 'A recreational camera-drone option with a brushless-motor listing. Contact us for the exact variant, a camera sample, and the current package.',
+    tags: ['Camera model', 'Brushless listing', 'Package check'],
+    source: 'https://zonealpha.in/products/j6-pro-brushless-motor-drone-with-gimball-camera-180-camera',
+    note: 'The retailer advertises a rotating camera. This does not establish DJI-style stabilisation or image quality. Features and bundle contents need confirmation.',
+  },
+  {
+    id: 'd1-pro', name: 'D1 Pro', kind: 'toy', label: 'Big fun. Small footprint.',
+    image: '/assets/d1-pro.png', color: 'Light grey', style: 'Everyday play',
+    description: 'A compact recreational-drone listing for your next flying session. Ask us about the remote, battery package, and suitability for your flying space.',
+    tags: ['Compact format', 'Recreational flying', 'Package check'],
+    source: 'https://zonealpha.in/products/d1-pro-smart-drone-with-1800mah-battery-360-stunts-remote',
+    note: 'Retailer battery and performance claims are not independently tested. Confirm the exact aircraft, accessories, and operating guidance before purchase.',
+  },
+  {
+    id: 'djw-8', name: 'DJW 8', kind: 'toy', label: 'Your next model. On request.',
+    image: null, modelMark: '(8)', color: 'To confirm', style: 'Model request', requestOnly: true,
+    description: 'Looking for DJW 8? Send us the model name or a reference photo on WhatsApp. We will confirm its identity, specifications, availability, and price before offering it for sale.',
+    tags: ['On request', 'Exact model to confirm'],
+    note: 'An exact retailer listing for DJW 8 could not be verified. No product image, technical specifications, stock, or price is asserted for this model.',
+  },
+  {
+    id: 'dynalog-k19', name: 'Dynalog K19', kind: 'toy', label: 'Find the exact fit.',
+    image: null, modelMark: '(K19)', color: 'To confirm', style: 'Model request', requestOnly: true,
+    description: 'Ask us specifically about Dynalog K19. We will verify the brand and model before providing a quote. It is kept separate from the retailer-listed K19 Max.',
+    tags: ['On request', 'Brand and variant check'],
+    note: 'An exact Dynalog K19 listing could not be verified. K19 Max imagery and specifications are not attributed to this requested model.',
+  },
+];
